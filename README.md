@@ -15,7 +15,6 @@ install.packages("remotes")
 remotes::install_github("NathanWeed16/reservesens")
 ```
 
-Install from `NathanWeed16/reservesens` after the repository is published.
 From a local checkout of this repository, install with `R CMD INSTALL .`.
 
 The analytical functions use base R. The optional 3-D bar plot requires the
