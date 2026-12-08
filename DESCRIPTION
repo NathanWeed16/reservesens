@@ -1,0 +1,17 @@
+Package: reservesens
+Title: Claim-Level Sensitivity Analysis for Mack Reserves
+Version: 0.1.0
+Authors@R: person(given = "Nathan", family = "Weed",
+    role = c("aut", "cre"), email = "nrw16@byu.edu")
+Author: Nathan Weed [aut, cre]
+Maintainer: Nathan Weed <nrw16@byu.edu>
+Description: Calculates analytical derivatives of Mack chain-ladder reserve
+    estimates with respect to individual incremental claims, recalculates
+    reserves after finite claim changes, and provides plots for exploring
+    claim influence and derivative approximation error.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Suggests: plot3D
+URL: https://github.com/NathanWeed16/reservesens
+BugReports: https://github.com/NathanWeed16/reservesens/issues

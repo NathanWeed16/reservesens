@@ -1,0 +1,6 @@
+export(cumulative_to_incremental)
+export(incremental_to_cumulative)
+export(finite_reserve_change)
+export(mack_reserve_sensitivity)
+export(plot_mack_sensitivity_3d)
+export(plot_reserve_change_approximation)
